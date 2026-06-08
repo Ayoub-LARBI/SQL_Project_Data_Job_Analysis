@@ -2,7 +2,15 @@
 
 ## Project Overview
 
-This project explores the remote Data Analyst job market using SQL. The analysis focuses on identifying the highest-paying remote Data Analyst roles, the skills required for those positions, the most in-demand skills, and the skills associated with the highest salaries.
+This project was completed as part of a Data Analytics course and serves as a portfolio project to demonstrate my SQL skills. Using real-world job posting data, I performed exploratory analysis to identify top-paying Data Analyst roles, in-demand skills, and the relationship between skills and salary.
+
+Key SQL concepts demonstrated:
+- Joins
+- Common Table Expressions (CTEs)
+- Aggregate Functions
+- Grouping and Filtering
+- Subqueries
+- Data Exploration and Insight Generation
 
 > **Note:** This is **not an original project idea**. I completed this project as part of a SQL/Data Analytics course and used it as a hands-on learning exercise to practice SQL querying, data analysis, and deriving insights from real-world datasets. 🎓💡
 
