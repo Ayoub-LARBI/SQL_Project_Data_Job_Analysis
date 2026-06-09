@@ -12,6 +12,8 @@ Key SQL concepts demonstrated:
 - Subqueries
 - Data Exploration and Insight Generation
 
+Check out the SQL queries here : [project_sql folder](project_sql)
+
 > **Note:** This is **not an original project idea**. I completed this project as part of a SQL/Data Analytics course and used it as a hands-on learning exercise to practice SQL querying, data analysis, and deriving insights from real-world datasets. 🎓💡
 
 ---
